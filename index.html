@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Платформа объявлений</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Платформа для продажи подержанных вещей</h1>
+
+    <div class="form-block">
+        <h2>Добавить объявление</h2>
+
+        <input type="text" id="title" placeholder="Название товара">
+        <textarea id="description" placeholder="Описание"></textarea>
+        <input type="number" id="price" placeholder="Цена">
+
+        <button id="addBtn">Добавить</button>
+    </div>
+
+    <div class="list-block">
+        <h2>Список объявлений</h2>
+        <div id="items"></div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
